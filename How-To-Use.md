@@ -14,6 +14,8 @@ Damage dies let you choose how many of each standard D&D die you need to roll fo
 # Enemy Stats
 Enemy Armor Class is the minimum number you must roll to hit
 
+Enemy HP is how much damage you have to do in total to kill the "enemy"
+
 # Lucky
 
 Lucky enables the halfling lucky racial trait, letting you reroll if you get a 1
